@@ -71,7 +71,7 @@ jobs:
           cache-from: type=gha
       - name: Grype vulnerability scan
         id: scan
-        uses: anchore/scan-action@v7.4.2
+        uses: anchore/scan-action@v7.4.3
         with:
           image: speedtest2mqtt:scan
           fail-build: true
@@ -80,7 +80,7 @@ jobs:
           output-format: sarif
       - name: Show vulnerabilities
         if: failure() && steps.scan.outcome == 'failure'
-        uses: anchore/scan-action@v7.4.2
+        uses: anchore/scan-action@v7.4.3
         with:
           image: speedtest2mqtt:scan
           fail-build: false
