@@ -10,6 +10,7 @@ services:
       - MQTT_HOST=${MQTT_HOST}
       - MQTT_USER=${MQTT_USER}
       - MQTT_PASS=${MQTT_PASS}
+      - MQTT_PORT=${MQTT_PORT}
       - MQTT_ID=speedtest2mqtt
       - MQTT_TOPIC=speedtest
       - MQTT_OPTIONS=-r
