@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 # Fournis automatiquement par Buildx pour chaque plateforme
 ARG TARGETARCH
